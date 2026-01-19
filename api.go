@@ -189,6 +189,7 @@ func translateV1(text string, from string, to string) (*Translated, error) {
 	if err != nil {
 		return nil, fmt.Errorf("Error! GetCookies Body.")
 	}
+	fmt.Println("1111111111111111", string(raw))
 	res := strings.Split(string(raw)[6:], "\n")
 	var resp []interface{}
 	err = json.Unmarshal([]byte(res[1]), &resp)
